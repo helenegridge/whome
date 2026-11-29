@@ -45,7 +45,6 @@ $(function () {
     $image.on("load", function () {
       $container.append($image, $link);
       $("#snapshots").append($container);
-
       if (onLoad) onLoad();
     });
 
@@ -93,7 +92,6 @@ $(function () {
     snapshotUrl = "https://image.thum.io/get/width/1200/" + pageUrlString;
 
     $("#status").text("Snapshot wird erstellt …");
-    $("#download-button").prop("disabled", true);
 
     createSnapshotContainer(
       pageUrlString,
@@ -101,41 +99,10 @@ $(function () {
       function () {
         saveSnapshot(pageUrlString, snapshotUrl);
         $("#status").text("Snapshot erstellt.");
-        $("#download-button").prop("disabled", false);
       },
       function () {
         $("#status").text("Snapshot konnte nicht geladen werden. Bitte URL prüfen und erneut versuchen.");
       }
     );
-  });
-
-  $("#download-button").on("click", async function () {
-    if (!snapshotUrl) return;
-
-    try {
-      const response = await fetch(snapshotUrl);
-
-      if (!response.ok) {
-        throw new Error("Download nicht verfügbar.");
-      }
-
-      const blob = await response.blob();
-      const blobUrl = URL.createObjectURL(blob);
-      const link = document.createElement("a");
-
-      link.href = blobUrl;
-      link.download = "snapshot.png";
-      document.body.appendChild(link);
-      link.click();
-      link.remove();
-
-      URL.revokeObjectURL(blobUrl);
-    } catch {
-      // Bei fehlender CORS-Freigabe den Screenshot in einem Tab öffnen.
-      window.open(snapshotUrl, "_blank", "noopener");
-      $("#status").text(
-        "Der direkte Download wurde blockiert. Im geöffneten Tab kannst du das Bild speichern."
-      );
-    }
   });
 });
