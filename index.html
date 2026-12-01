@@ -3,9 +3,10 @@
 <heade>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>webhome</title>
+    <title>entry</title>
     <link rel="stylesheet" href="stylesheet.css"/>
     <script src="jquery.js"></script>
+    <script src="default.js" defer></script>
     <script src="sitewebshot.js" defer></script>
 </heade>
 <body>
@@ -28,13 +29,11 @@
             onclick="changeValue()"
             required
             >
-            <script>function changeValue(){document.getElementById("url").setAttribute("value", "https://");}</script>
             <button type="submit">go</button>
-<!--            <button id="download-button" type="button" disabled>save</button>-->
         </div>
-    </form>
+        </form>
         <p id="status" role="status"></p>
-    <div id="snapshots" aria-live="polite"></div>
+        <div id="snapshots" aria-live="polite"></div>
       <p class="placeholder"></p>
     </div>
     </main>
