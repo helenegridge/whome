@@ -91,13 +91,17 @@ $(function () {
     const pageUrlString = pageUrl.href;
     snapshotUrl = "https://image.thum.io/get/width/1200/" + pageUrlString;
 
+    $("#status").text("Snapshot wird erstellt …");
+
     createSnapshotContainer(
       pageUrlString,
       snapshotUrl,
       function () {
         saveSnapshot(pageUrlString, snapshotUrl);
+        $("#status").text("Snapshot erstellt.");
       },
       function () {
+        $("#status").text("Snapshot konnte nicht geladen werden. Bitte URL prüfen und erneut versuchen.");
       }
     );
   });
