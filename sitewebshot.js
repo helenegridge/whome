@@ -13,16 +13,6 @@ $(function () {
 
   function saveSnapshot(pageUrl, imageUrl) {
     const snapshots = getSavedSnapshots();
-
-    // Doppelte Einträge derselben URL vermeiden.
-    const filtered = snapshots.filter((snapshot) => snapshot.pageUrl !== pageUrl);
-    filtered.unshift({ pageUrl, imageUrl });
-
-    try {
-      localStorage.setItem(storageKey, JSON.stringify(filtered));
-    } catch {
-      $("#status").text("Snapshot erstellt, aber der Browser-Speicher ist voll.");
-    }
   }
 
   function createSnapshotContainer(pageUrl, imageUrl, onLoad, onError) {
@@ -73,7 +63,6 @@ $(function () {
 
   $("#snapshot-form").on("submit", function (event) {
     event.preventDefault();
-
     const input = $("#url").val().trim();
     let pageUrl;
 
@@ -84,25 +73,18 @@ $(function () {
         throw new Error("Nur HTTP- und HTTPS-Adressen sind erlaubt.");
       }
     } catch (error) {
-      $("#status").text(error.message || "Bitte eine gültige URL eingeben.");
       return;
     }
 
     const pageUrlString = pageUrl.href;
     snapshotUrl = "https://image.thum.io/get/width/1200/" + pageUrlString;
 
-    $("#status").text("Snapshot wird erstellt …");
-
     createSnapshotContainer(
       pageUrlString,
       snapshotUrl,
       function () {
-        saveSnapshot(pageUrlString, snapshotUrl);
-        $("#status").text("Snapshot erstellt.");
+      saveSnapshot(pageUrlString, snapshotUrl);
       },
-      function () {
-        $("#status").text("Snapshot konnte nicht geladen werden. Bitte URL prüfen und erneut versuchen.");
-      }
     );
   });
 });
