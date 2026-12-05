@@ -47,7 +47,7 @@ float: right;
 margin-right:18px;
 }
 #fold-tumb{
-
+display:none;
 height:auto;
 border-bottom:1.6px solid #009FFFFF;
 }
@@ -73,7 +73,7 @@ justify-items:center;
 justify-content:space-between;
 }
 #foldGameMain{
-display:none;
+display:grid;
     height:auto;
 border-bottom:1.6px solid #009FFFFF;
 
