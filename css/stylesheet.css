@@ -1,0 +1,345 @@
+* {
+   box-sizing: border-box;
+}
+
+html {
+    font-family:arial;
+    background-color:#100021FF;
+}
+heade{
+    background-color:#100021FF;
+}
+body {
+    margin: 0;
+    padding: auto;
+    color:white;
+    background:#100021FF;
+    font-size:20px;
+}
+
+h1 {
+    margin: 0 auto;
+    font-size:30px;
+    color:#EFB4FFFF;
+}
+h2 {
+    margin: 0 auto;
+    font-size:40px;
+    color:#E789FFFF;
+}
+
+.bar{
+    width: 100%;
+    margin: 0 auto;
+    background: #100021FF;
+    display:block flow-root;
+}
+}
+#toptop{
+    margin-top:12px;
+}
+/*#app-id01{
+            border-bottom:1.6px solid #FF13C9FF;*/
+}
+
+#fold-options-img {
+float: right;
+margin-right:18px;
+}
+#fold-tumb{
+
+height:auto;
+border-bottom:1.6px solid #009FFFFF;
+}
+#snapImage{
+    margin-left: 32px;
+}
+#snapImage:hover{
+    border: 1.6px solid #6BFFF3FF;
+}
+
+#fold-loop{
+    display:none;
+}
+#fold-options{
+        display:none;
+}
+#fold-look-at{
+height:auto;
+/*display:grid;*/
+display:none;
+border-bottom:1.6px solid #009FFFFF;
+justify-items:center;
+justify-content:space-between;
+}
+#foldGameMain{
+display:none;
+    height:auto;
+border-bottom:1.6px solid #009FFFFF;
+
+}
+#foldDetailsLookAt{
+display:grid;
+height:auto;
+
+justify-items:center;
+justify-content:space-between;
+}
+.fold-mainclass{
+    color:#A799FFFF;
+    font-size:0px;
+}
+.fold-pre{
+}
+.fold-summary{
+    width:auto;
+}
+.fold-img{
+    width: 40px;
+    height: 40px;
+    display:grid;
+    justify-items:center;
+    justify-content:space-between;
+    margin-top: 32px;
+    background-color: black;
+    background-size:cover;
+    cursor: pointer;
+    border: none;
+    position:absolute;
+}
+.fold-img:hover{
+    border: 2.4px solid #FF700EFF;
+}
+#foldImgGame{
+border:0.8px solid #0FBFBFFF;
+position:center;
+}
+#foldImgGame:hover{
+border:1.6px solid #0FBFBFFF;}
+#foldLookAtClass{
+border:0.8px solid #009FFFFF;}
+#foldLookAtClass:hover{
+border:1.6px solid #009FFFFF;}
+
+.titel{
+    float:left;
+    margin-left: 5px;
+    margin-top:12px;
+}
+.titel button{
+    height:50px;
+    width:50px;
+    background-color: black;
+    cursor: pointer;
+    background-size:cover;
+    opacity:1;
+    margin-left:6px;
+    border: 1.6px solid #FF700EFF;
+}
+.titel button:hover{
+    border: 2.4px solid #FF700EFF;
+}
+.titel button[id="homeSign"]{
+}
+.titel button[id="ingo-img"]{
+}
+.titel button[id="f01"]{
+}
+.titel button[id="w01"]{
+}
+.titel button[id="bat01"]{
+}
+.titel button[id="tast01"]{
+}
+
+.input-function{
+    float: right;
+    margin-right: 5px;
+    margin-top:12px;
+    display:block flow;
+}
+.input-function button{
+    height:50px;
+    width:50px;
+    background-color: black;
+    cursor: pointer;
+    background-size:cover;
+    opacity:1;
+   margin-left:5px;
+    border: 1.6px solid #FF700EFF;
+}
+.input-function button:hover{
+    border: 2.4px solid #FF700EFF;
+}
+.input-function button[id="snapshotfunc"]{
+}
+.input-function button[id="infoFun"]{
+}
+.input-function button[id="editList"]{
+}
+.input-function button[id="opt01"]{
+}
+.input-function button[id="sortPaths"]{
+}
+.input-function button[id="sortFavourits"]{
+    margin-right:5px;
+}
+
+.app {
+    margin-top:12px;
+    display:grid;
+    justify-content:space-around;
+    justify-items:center
+}
+.controls {
+    display:flex;
+}
+.controls input {
+    height: 32px;
+    width: -webkit-fill-available;
+    background: black;
+    color: #BE43ADFF;
+    text-align:center;
+    font-size:18px;
+    border: 1.6px solid #BE43ADFF;
+}
+.app button {
+    height:40px;
+    width:40px;
+    background-color: transparent;
+    cursor: pointer;
+    background-size:cover;
+    opacity:1;
+    margin-top:12px;
+    margin-bottom:32px;
+    border: 1.6px solid #BE43ADFF;
+    display:grid;
+    justify-content:space-around;
+    justify-items:center
+}
+.app button[type="submit"]{
+}
+.app button:hover{
+    border: 2.4px solid #BE43ADFF;
+}
+.app button:disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
+}
+
+.look-images{
+    margin-top:32px;
+    display:grid;
+    justify-content:space-around;
+    justify-items:center
+}
+.look-image{
+    justify-items: stretch;
+    height: 128px;
+    width: 128px;
+    background-color: transparent;
+    cursor: pointer;
+    background-size: cover;
+    opacity: 1;
+    margin-bottom:24px;
+    display:inline;
+    border: 1.6px solid #0FBFBFFF;
+}
+.input-numeric-div{
+    width:100%;
+}
+.input-numeric-input{
+    height: auto;
+    width: auto;
+    background: black;
+    color: #0FBFBFFF;
+    font-size:18px;
+    border: 1.6px solid #0FBFBFFF;
+}
+#inputNumericDiv{
+    z-index:20;
+    float:left;
+    display:inline-table;
+    position:fixed;
+    height: auto;
+    margin-left: 12px;
+    margin-top: 210px;
+}
+#inputNumericDiv02{
+z-index:20;
+float:left;
+display:inline-table;
+position:fixed;
+height: auto;
+margin-left: 92px;
+margin-top: 210px;
+
+}
+#inputNumericDiv03{
+z-index:20;
+float:left;
+display:inline-table;
+position:fixed;
+height: auto;
+margin-left: 172px;
+margin-top: 210px;
+
+}
+#inputNumericDiv04{
+z-index:20;
+float:left;
+display:inline-table;
+position:fixed;
+height: auto;
+margin-left: 252px;
+margin-top: 210px;
+}
+
+
+#snapshot-form{
+    float:left;
+    margin-left: 5px;
+}
+#status {
+}
+#snapshots {
+    min-height: auto;
+    width: 100%;
+    overflow: auto;
+    display: inline;
+    place-items: auto;
+    border-radius: 6px;
+    background: #2C1955FF;
+}
+.snapshot-container{
+    width: 33.3%;
+    z-index:10;
+    overflow: auto;
+    display: inline flow-root;
+    place-items: center;
+    place-items: auto;
+    padding: 12px 12px;
+    border: 1px solid  #FF700EFF;
+    border-radius: 6px;
+    background: #2C1955FF;
+}
+.snapshot-container img{
+    max-width: 100%;
+    height: auto;
+    background: black;
+}
+.snapshot-container a{
+    margin-top:3px;
+    text-decoration:none;
+    color: #A799FFFF;
+}
+.placeholder {
+    color: #2C1054FF;
+}
+
+@media (max-width: 600px) {
+    .controls {
+        flex-direction: column;
+    }
+}
+
