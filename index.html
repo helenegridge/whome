@@ -4,38 +4,149 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>entry</title>
-    <link rel="stylesheet" href="stylesheet.css"/>
-    <script src="jquery.js"></script>
-    <script src="default.js" defer></script>
-    <script src="sitewebshot.js" defer></script>
+    <link rel="stylesheet" href="css/stylesheet.css"/>
+    <link rel="stylesheet" href="css/table.css"/>
+<!--    <link rel="stylesheet" href="css/snap.css"/>
+    <link rel="stylesheet" href="css/fold.css"/>
+    <link rel="stylesheet" href="css/game.css"/>
+    <link rel="stylesheet" href="css/input.css"/>
+    <link rel="stylesheet" href="css/game.css"/>-->
+    <script src="scr/query.js"></script>
+    <script src="scr/default.js" defer></script>
+    <script src="scr/sitewebshot.js" defer></script>
 </heade>
 <body>
-    <main class="topbar">
-        <div id="titel">
-            <h2>entry</h2>
+    <main class="bar" id="toptop">
+        <div class="titel">
+            <button type="homeButton"  id="homeSign" />
+            <button type="homeButton"  id="ingo-img" />
+            <button type="homeButton"  id="f01" />
+            <button type="homeButton"  id="w01" />
+            <button type="homeButton"  id="bat01" />
+            <button type="homeButton"  id="tast01" />
         </div>
-        <div class="links-topbar">
-            <h2></h2>
+
+        <div class="input-function">
+            <button type="button"  id="snapshotfunc"/>
+            <button type="button" id="infoFun" />
+            <button  type="button"  id="editList" />
+            <button  type="button"  id="opt01" />
+            <button  type="button"  id="sortPaths" />
+            <button  type="button"  id="sortFavourits" />
         </div>
     </main >
-    <main class="app">
+
+    <main class="app" id="app-id01">
         <form id="snapshot-form">
-        <div class="controls">
-            <input
-            id="url"
-            type="url"
-            placeholder="site preview"
-            value=""
-            onclick="changeValue()"
-            required
-            >
-            <button type="submit">go</button>
-        </div>
+            <div class="controls">
+                <input
+                id="url"
+                type="url"
+                placeholder=""
+                value=""
+                oninput="changeValue()"
+                required
+                />
+            </div>
         </form>
-        <p id="status" role="status"></p>
-        <div id="snapshots" aria-live="polite"></div>
-      <p class="placeholder"></p>
-    </div>
+        <button type="submit" id="goButton"/>
     </main>
+
+    <main class="bar" id="tumb-main">
+        <details class="fold-mainclass" id="snap-details">
+            <summary class="fold-summary" id="fold-tumb">
+                <img  type="image" class="fold-img" id="snapImage" />
+                <!--src="assets/img/looppan02.png" -->
+            </summary>
+            <pre class="fold-pre" id="fold-05" role="tabpanel">
+            </pre>
+            <p id="status" role="status"></p>
+            <div id="snapshots" aria-live="polite"></div>
+        </details>
+    </main>
+
+    <main class="bar" id="game-main">
+        <details class="fold-mainclass" id="foldGameMain">
+            <summary class="fold-summary" id="foldGameSum">
+                <img type="image" class="fold-img" id="foldImgGame" src="assets/img/game02.png" />
+            </summary>
+            <pre class="fold-pre" id="fold-04" role="tabpanel"></pre>
+            <div class="input-numeric-div" id="inputNumericDiv">
+                <input type="password" step="number"  size="2" class="input-numeric-input" id="inputNumericInput"/>
+            </div>
+            <div class="input-numeric-div" id="inputNumericDiv02">
+                <input type="password" step="number" size="2" class="input-numeric-input" id="inputNumericInput02"/>
+            </div>
+            <div class="input-numeric-div" id="inputNumericDiv03">
+                <input type="password" step="number" size="2" class="input-numeric-input" id="inputNumericInput03"/>
+            </div>
+            <div class="input-numeric-div" id="inputNumericDiv04">
+                <input type="password" step="number" size="2" class="input-numeric-input" id="inputNumericInput04"/>
+            </div>
+            <div class="look-images">
+                <img type="image" class="look-image" src="assets/img/face03_2.png"/>
+                <img type="image" class="look-image" src="assets/img/w02.png"/>
+                <img type="image" class="look-image" src="assets/img/bat02.png"/>
+            </div>
+        </details>
+    </main>
+
+    <main class="bar" id="loop-main">
+        <details class="fold-mainclass">
+            <summary class="fold-summary" id="fold-loop">
+                <img type="image" class="fold-img" src="assets/img/timg1.png" />
+            </summary>
+            <pre class="fold-pre" id="fold-04" role="tabpanel"></pre>
+        </details>
+    </main>
+
+    <main class="bar" id="options-main">
+        <details class="fold-mainclass">
+            <summary class="fold-summary" id="fold-options">
+                <img type=image  class="fold-img" src="assets/img/timg3.png" />
+            </summary>
+            <pre class="fold-pre" id="fold-01" role="tabpanel"></pre>
+        <h1></br></h1>
+        </details>
+    </main>
+
+    <main class="bar" id="look-at">
+        <details class="fold-mainclass" id="foldDetailsLookAt">
+            <summary class="fold-summary" id="fold-look-at">
+                <img type=image  class="fold-img" id="foldLookAtClass" src="assets/img/timg3.png" />
+            </summary>
+            <pre class="fold-pre" id="fold-01" role="tabpanel"></pre>
+            <div class="table-div-class" id="table01">
+            <table>
+                <tr>
+                    <th><img type=image  class="table-image" id="tableImage" src="assets/img/ab.png" /></th>
+                    <th><img type=image  class="table-image" id="tableImage" src="assets/img/thing.png" /></th>
+                    <th><img type=image  class="table-image" id="tableImage" src="assets/img/earth.png" /></th>
+                    <th><img type=image  class="table-image" id="tableImage" src="assets/img/loc.png" /></th>
+                </tr>
+                <tr>
+                    <td>https://www.radio.io/klassik/zugefrau/</td>
+                    <td>4565484515146151</td>
+                    <td>Avarlinia</td>
+                    <td>Varna</td>
+                </tr>
+                <tr>
+                    <td>www.parität.es</td>
+                    <td>4565484515146151</td>
+                    <td>Avarlinia</td>
+                    <td>Erna</td>
+                </tr>
+                <tr>
+                    <td>www.vogel.at</td>
+                    <td>4565484515146151</td>
+                    <td>Avarlinia</td>
+                    <td>Orno</td>
+                </tr>
+            </table>
+            </div>
+        </details>
+    </main>
+</details>
+</main>
 </body>
 </html>
