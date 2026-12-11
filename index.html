@@ -1,133 +1,76 @@
 <!doctype html>
 <html lang="de">
-<heade>
+<header>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>entry</title>
-    <link rel="stylesheet" href="css/stylesheet.css"/>
-    <link rel="stylesheet" href="css/table.css"/>
+    <link rel="stylesheet" href="css/stylesheet.css">
+    <link rel="stylesheet" href="css/table.css">
     <script src="jquery_min.js"></script>
-    <script src="default.js" defer></script>
-    <script src="sitewebshot.js" defer></script>
-</heade>
+    <script src="snap.js" defer></script>
+</header >
 <body>
-    <main class="bar" id="toptop">
-        <div class="titel">
-            <button type="homeButton"  id="homeSign" />
-            <button type="homeButton"  id="ingo-img" />
-            <button type="homeButton"  id="f01" />
-            <button type="homeButton"  id="w01" />
-            <button type="homeButton"  id="bat01" />
-            <button type="homeButton"  id="tast01" />
-        </div>
 
-        <div class="input-function">
-            <button type="button"  id="snapshotfunc"/>
-            <button type="button" id="infoFun" />
-            <button  type="button"  id="editList" />
-            <button  type="button"  id="opt01" />
-            <button  type="button"  id="sortPaths" />
-            <button  type="button"  id="sortFavourits" />
+    <main class="bar" id="top-01">
+        <div class="topbarLeft">
+            <button type="button" id="topBut_01"></button>
+            <button type="button" id="topBut_02"></button>
+            <button type="button" id="topBut_03"></button>
         </div>
-    </main >
+        <div class="topbarRight">
+            <button type="button" id="topBut_04"></button>
+            <button type="button" id="topBut_05"></button>
+            <button type="button" id="topBut_06"></button>
+        </div>
+    </main>
 
     <main class="app" id="app-id01">
         <form id="snapshot-form">
             <div class="controls">
-                <input
-                id="url"
-                type="url"
-                placeholder=""
-                value=""
-                oninput="changeValue()"
-                required
-                />
+                <input id="url" type="url" required>
             </div>
+            <span class="submit-slot">
+                <button type="submit" id="goButton"></button>
+                <span id="snapshot-loader" aria-hidden="true"></span>
+            </span>
         </form>
-        <button type="submit" id="goButton"/>
-    </main>
-
-    <main class="bar" id="tumb-main">
-        <details class="fold-mainclass" id="snap-details">
-            <summary class="fold-summary" id="fold-tumb">
-                <img  type="image" class="fold-img" id="snapImage" />
-                <!--src="assets/img/looppan02.png" -->
-            </summary>
-            <pre class="fold-pre" id="fold-05" role="tabpanel">
-            </pre>
-     <!--       <p id="status" role="status"></p>
-            <div id="snapshots" aria-live="polite"></div>-->
-        </details>
     </main>
 
     <main class="bar" id="game-main">
         <details class="fold-mainclass" id="foldGameMain">
             <summary class="fold-summary" id="foldGameSum">
-                <img type="image" class="fold-img" id="foldImgGame"" />
+                <img class="fold-img" id="foldImgGame" alt="">
+                <button type="button" class="fold-img" id="minBut"
+                        aria-label="Snapshots verkleinern">−</button>
+                <img class="fold-img" id="equalImg" alt="">
+                <button type="button" class="fold-img" id="plusBut"
+                        aria-label="Snapshots vergrößern">+</button>
             </summary>
             <pre class="fold-pre" id="fold-04" role="tabpanel"></pre>
-            
             <p id="status" role="status"></p>
             <div id="snapshots" aria-live="polite"></div>
         </details>
     </main>
 
-    <main class="bar" id="loop-main">
-        <details class="fold-mainclass">
-            <summary class="fold-summary" id="fold-loop">
-                <img type="image" class="fold-img" />
+    <main class="bar" id="game-main-02">
+        <details class="fold-mainclass" id="foldGameMain-02">
+            <summary class="fold-summary" id="foldGameSum-02">
+                <img class="fold-img" id="foldImgGame-02" alt="">
             </summary>
-            <pre class="fold-pre" id="fold-04" role="tabpanel"></pre>
-        </details>
-    </main>
-
-    <main class="bar" id="options-main">
-        <details class="fold-mainclass">
-            <summary class="fold-summary" id="fold-options">
-                <img type=image  class="fold-img" />
-            </summary>
-            <pre class="fold-pre" id="fold-01" role="tabpanel"></pre>
-        <h1></br></h1>
-        </details>
-    </main>
-
-    <main class="bar" id="look-at">
-        <details class="fold-mainclass" id="foldDetailsLookAt">
-            <summary class="fold-summary" id="fold-look-at">
-                <img type=image  class="fold-img" id="foldLookAtClass" src="assets/img/timg3.png" />
-            </summary>
-            <pre class="fold-pre" id="fold-01" role="tabpanel"></pre>
-            <div class="table-div-class" id="table01">
+            <pre class="fold-pre" id="fold-05" role="tabpanel"></pre>
             <table>
-                <tr>
-                    <th><img type=image  class="table-image" id="tableImage" /></th>
-                    <th><img type=image  class="table-image" id="tableImage"/></th>
-                    <th><img type=image  class="table-image" id="tableImage" /></th>
-                    <th><img type=image  class="table-image" id="tableImage" /></th>
+                <tr class="trClass01" id="tr-00">
+                    <th><img class="table-image" id="tableImage-01" alt=""></th>
+                    <th><img class="table-image" id="tableImage-02" alt=""></th>
+                    <th><img class="table-image" id="tableImage-03" alt=""></th>
+                    <th><img class="table-image" id="tableImage-04" alt=""></th>
                 </tr>
-                <tr>
-                    <td>https://www.radio.io/klassik/zugefrau/</td>
-                    <td>4565484515146151</td>
-                    <td>Avarlinia</td>
-                    <td>Varna</td>
-                </tr>
-                <tr>
-                    <td>www.parität.es</td>
-                    <td>4565484515146151</td>
-                    <td>Avarlinia</td>
-                    <td>Erna</td>
-                </tr>
-                <tr>
-                    <td>www.vogel.at</td>
-                    <td>4565484515146151</td>
-                    <td>Avarlinia</td>
-                    <td>Orno</td>
+                <tr class="trClass01" id="tr-01">
+                    <td id="td-1-1"></td><td id="td-1-2"></td><td id="td-1-3"></td><td id="td-1-4"></td>
                 </tr>
             </table>
-            </div>
         </details>
     </main>
-</details>
-</main>
+
 </body>
 </html>
