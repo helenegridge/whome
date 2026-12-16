@@ -1,9 +1,7 @@
 * {
-    box-sizing: border-box;
+box-sizing: border-box;
 }
-
-html,
-body {
+html, body {
     margin: 0;
     min-height: 100%;
     font-family: Arial, sans-serif;
@@ -11,39 +9,53 @@ body {
     background: #100021FF;
     font-size: 20px;
 }
-
 .bar {
     display: flow-root;
     width: 100%;
     margin: 0 auto;
     background: #100021FF;
 }
-
+.topbarLeft {
+    float: left;
+    margin-top: 12px;
+    margin-left: 5px;
+}
+.topbarRight {
+    display: block;
+    float: right;
+    margin-top: 12px;
+    margin-right: 5px;
+}
+.topbarLeft button, .topbarRight button {
+    width: 50px;
+    height: 50px;
+    margin-left: 5px;
+    border: 1.6px solid #FF700EFF;
+    background: black;
+    background-size: cover;
+    cursor: pointer;
+}
+.topbarLeft button:hover, .topbarRight button:hover {
+    border: 2.4px solid #FF700EFF;
+}
+.topbarRight button[id="topBut_06"] {
+    margin-right: 5px;
+}
 #top-01 {
     margin-top: 32px;
 }
-
-#foldGameMain {
+#foldGameMain-02 {
     display: grid;
     height: auto;
     border-bottom: 0.8px solid #30104EFF;
 }
-
-#foldGameMain-02 {
-    display: none;
-    height: auto;
-    border-bottom: 0.8px solid #30104EFF;
-}
-
 .fold-mainclass {
     color: #A799FFFF;
     font-size: 0;
 }
-
 .fold-summary {
     width: auto;
 }
-
 .fold-img {
     display: grid;
     justify-items: center;
@@ -58,103 +70,37 @@ body {
     background-size: cover;
     cursor: pointer;
 }
-
 .fold-mainclass button {
     width: 40px;
     height: 40px;
     margin-left: 104px;
     border: 1.6px solid green;
 }
-
 .fold-mainclass button:hover {
     border: 2.4px solid green;
 }
-
-#plusBut {
-    width: 40px;
-    height: 40px;
-    margin-top: 32px;
-    margin-left: 248px;
-    border: 1.6px solid green;
-}
-
-#equalImg {
-    width: 40px;
-    height: 40px;
-    margin-top: 32px;
-    margin-left: 176px;
-    border: 1.6px solid green;
-    cursor: default;
-}
-
-#foldImgGame {
-    border: 0.8px solid #0FBFBFFF;
-}
-
-#foldImgGame:hover {
-    border: 1.6px solid #0FBFBFFF;
-}
-
-.topbarLeft {
-    float: left;
-    margin-top: 12px;
-    margin-left: 5px;
-}
-
-.topbarRight {
-    display: block;
-    float: right;
-    margin-top: 12px;
-    margin-right: 5px;
-}
-
-.topbarLeft button,
-.topbarRight button {
-    width: 50px;
-    height: 50px;
-    margin-left: 5px;
-    border: 1.6px solid #FF700EFF;
-    background: black;
-    background-size: cover;
-    cursor: pointer;
-}
-
-.topbarLeft button:hover,
-.topbarRight button:hover {
-    border: 2.4px solid #FF700EFF;
-}
-
-.topbarRight button[id="topBut_06"] {
-    margin-right: 5px;
-}
-
 .app {
-    display: grid;
+    display: flow-root;
     justify-content: space-around;
     justify-items: center;
-    margin-top: 12px;
+    margin: 20px auto;
 }
-
-#snapshot-form {
+#input-form {
+    margin-top:20px;
     display: grid;
     justify-items: center;
-    margin-left: 5px;
 }
-
 .controls {
-    display: flex;
 }
-
 .controls input {
-    width: 100%;
-    height: 32px;
+    width: 400px;
+    height: 42px;
     border: 1.6px solid #BE43ADFF;
     background: black;
     color: #BE43ADFF;
     text-align: center;
-    font-size: 18px;
+    font-size: 26px;
 }
-
 .submit-slot {
     position: relative;
     display: inline-block;
@@ -163,105 +109,35 @@ body {
     margin-top: 12px;
     margin-bottom: 32px;
 }
-
 #goButton,
-#snapshot-loader {
+#submit-loader {
     position: absolute;
     inset: 0;
     z-index: 20;
-    width: 40px;
-    height: 40px;
+    width: 50px;
+    height: 50px;
 }
-
 #goButton {
     border: 1.6px solid #BE43ADFF;
     background: black;
     cursor: pointer;
 }
-
 #goButton:hover {
     border: 2.4px solid #BE43ADFF;
 }
-
 #goButton:disabled {
     cursor: not-allowed;
     opacity: 0.5;
 }
-
-#snapshot-loader {
+#submit-loader {
     display: none;
     border: 4px solid #2C1955FF;
     border-top-color: #BE43ADFF;
     border-radius: 50%;
     animation: snapshot-spin 0.8s linear infinite;
 }
-
 @keyframes snapshot-spin {
     to {
         transform: rotate(360deg);
-    }
-}
-
-#snapshots {
-    --snapshot-width: 33.3%;
-    display: flex;
-    flex-wrap: wrap;
-    align-items: flex-start;
-    gap: 12px;
-    width: 100%;
-    overflow: auto;
-}
-
-.snapshot-container {
-    position: relative;
-    flex: 0 0 var(--snapshot-width, 33.3%);
-    width: var(--snapshot-width, 33.3%);
-    overflow: hidden;
-    padding: 12px 12px 42px;
-    border: 1px solid #FF700EFF;
-    border-radius: 6px;
-    background: #2C1955FF;
-}
-
-.snapshot-container img {
-    display: block;
-    max-width: 100%;
-    height: auto;
-    background: #2C1955FF;
-}
-
-.snapshot-remove {
-    position: absolute;
-    top: 8px;
-    right: 8px;
-    z-index: 20;
-    width: 32px;
-    height: 32px;
-    border: 1px solid #FF700EFF;
-    border-radius: 4px;
-    background: #100021FF;
-    color: white;
-    font-size: 24px;
-    line-height: 1;
-    cursor: pointer;
-}
-
-.snapshot-url {
-    position: absolute;
-    right: 12px;
-    bottom: 10px;
-    left: 12px;
-    z-index: 19;
-    overflow: hidden;
-    color: #A799FFFF;
-    text-align: center;
-    text-overflow: ellipsis;
-    white-space: nowrap;
-    text-decoration: none;
-}
-
-@media (max-width: 600px) {
-    .controls {
-        flex-direction: column;
     }
 }
