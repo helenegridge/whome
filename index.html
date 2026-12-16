@@ -6,8 +6,6 @@
     <title>entry</title>
     <link rel="stylesheet" href="css/stylesheet.css">
     <link rel="stylesheet" href="css/table.css">
-    <script src="jquery_min.js"></script>
-    <script src="snap.js" defer></script>
 </header >
 <body>
 
@@ -17,7 +15,6 @@
             <button type="button" id="topBut_02"></button>
             <button type="button" id="topBut_03"></button>
         </div>
-
         <div class="topbarRight">
             <button type="button" id="topBut_04"></button>
             <button type="button" id="topBut_05"></button>
@@ -26,33 +23,15 @@
     </main>
 
     <main class="app" id="app-id01">
-        <form id="snapshot-form">
+        <form id="input-form">
             <div class="controls">
                 <input id="url" type="url" required>
             </div>
-
             <span class="submit-slot">
                 <button type="submit" id="goButton"></button>
-                <span id="snapshot-loader" aria-hidden="true"></span>
+                <span id="submit-loader" aria-hidden="true"></span>
             </span>
         </form>
-    </main>
-
-    <main class="bar" id="game-main">
-        <details class="fold-mainclass" id="foldGameMain">
-            <summary class="fold-summary" id="foldGameSum">
-                <img class="fold-img" id="foldImgGame" alt="">
-                <button type="button" class="fold-img" id="minBut"
-                        aria-label="Snapshots verkleinern">−</button>
-                <img class="fold-img" id="equalImg" alt="">
-                <button type="button" class="fold-img" id="plusBut"
-                        aria-label="Snapshots vergrößern">+</button>
-            </summary>
-
-            <pre class="fold-pre" id="fold-04" role="tabpanel"></pre>
-            <p id="status" role="status"></p>
-            <div id="snapshots" aria-live="polite"></div>
-        </details>
     </main>
 
     <main class="bar" id="game-main-02">
@@ -60,7 +39,6 @@
             <summary class="fold-summary" id="foldGameSum-02">
                 <img class="fold-img" id="foldImgGame-02" alt="">
             </summary>
-
             <pre class="fold-pre" id="fold-05" role="tabpanel"></pre>
             <table>
                 <tr class="trClass01" id="tr-00">
@@ -70,10 +48,7 @@
                     <th><img class="table-image" id="tableImage-04" alt=""></th>
                 </tr>
                 <tr class="trClass01" id="tr-01">
-                    <td id="td-1-1"></td>
-                    <td id="td-1-2"></td>
-                    <td id="td-1-3"></td>
-                    <td id="td-1-4"></td>
+                    <td id="td-1-1"></td><td id="td-1-2"></td><td id="td-1-3"></td><td id="td-1-4"></td>
                 </tr>
             </table>
         </details>
