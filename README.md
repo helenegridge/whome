@@ -2,13 +2,10 @@
 
 entry
 -------
-version: 0.0.2
+version: 0.0.21
 --------------------
 
 references
---------
-
-    ref: https://www.thum.io for snaps
-    ref: duck.ai | luna
+-----------
 
 -------------------
